@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>my love life </title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Mobile Navigation -->
+  <header class="navbar">
+    <div class="container flex justify-between items-center py-8">
+      <a href="#hero" class="logo" style="font-family: 'Dancing Script', cursive; font-size: var(--font-size-2xl)">Our Love 💕</a>
+      <button id="hamburger" class="btn btn--outline btn--sm mobile-menu-btn" aria-label="Toggle navigation">☰</button>
+      <nav id="nav-menu" class="nav-menu hidden">
+        <a href="#anniversary-special">Anniversary Special</a>
+        <a href="#about-her">About Her</a>
+        
+        <a href="#timeline">Our Story</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#love-notes">Love Notes</a>
+        <a href="#special-memories">Special Memories</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero" style="background-image: url('images/hero/hero.jpeg');">
+    <div class="hero-overlay"></div>
+    <div class="hero-card card">
+      <div class="card__body text-center">
+        <h1 class="hero__title" style="font-family: 'Dancing Script', cursive;">Love of my Life</h1>
+        
+        <p class="hero__description">Our beautiful journey together 💖</p>
+        <button id="hero-heart" class="hero-heart-btn">💖 Tap for magic</button>
+      </div>
+    </div>
+    <div class="scroll-indicator" aria-hidden="true">Swipe up to explore ↑</div>
+    <div id="hearts" class="hearts-container"></div>
+  </section>
+
+  <!-- Anniversary Special Section -->
+  <section id="anniversary-special" class="anniversary-special-section py-16">
+    <div class="container">
+      <h2 class="text-center mb-8">From november 19th </h2>
+      <p class="text-center mb-16" style="color: var(--color-text-secondary);">Our journey from the first day to till today</p>
+      
+      <div class="anniversary-comparison">
+        <div class="comparison-slider" id="anniversary-slider">
+          <div class="comparison-slide active" data-year="2022">
+            <div class="anniversary-card card">
+              <div class="anniversary-image" style="height: auto; min-height: 200px; max-height: 400px; display: flex; align-items: center; justify-content: center;">
+                <img src="images/timeline/first-meet.jpg" alt="September 15, 2024 - First Meet" class="anniversary-img" loading="eager" style="width: 100%; height: auto; object-fit: contain;" />
+                <div class="anniversary-overlay">
+                  <p>november 19, 2022</p>
+                </div>
+              </div>
+              <div class="card__body text-center">
+                <h3>First Meet</h3>
+                <p>The beautiful day our journey began</p>
+              </div>
+            </div>
+          </div>
+         
+        </div>
+       
+  </section>
+
+  <!-- About Her Section -->
+  <section id="about-her" class="about-her-section py-16">
+    <div class="container">
+      <h2 class="text-center mb-8">Why I Love You</h2>
+      <p class="text-center mb-16" style="color: var(--color-text-secondary);">8 reasons why you're amazing (tap cards to flip)</p>
+      <div class="about-her-grid">
+        <!-- About her cards with real images -->
+        <div class="about-her-card card" data-index="0">
+          <div class="card-inner">
+            <div class="card-front">
+              <div class="about-her-image" style="height: auto; min-height: 200px; max-height: 350px; display: flex; align-items: center; justify-content: center; overflow: hidden;">
+                <img src="images/about-her/her-smile.jpg" alt="Her Radiant Smile" class="about-her-img" loading="lazy" style="width: 100%; height: auto; max-height: 350px; object-fit: contain;" />
+              </div>
+              <div class="about-her-text">
+                <h3>Her Radiant Smile</h3>
+                <p style="color: var(--color-text-secondary); margin-top: var(--space-8);">💖 Tap to see why</p>
+              </div>
+            </div>
+            <div class="card-back">
+              <h4>Her Radiant Smile</h4>
+              <p style="margin: var(--space-12) 0;">Smile hehe</p>
+              <small style="color: rgba(255,255,255,0.8);">💕 Tap again to flip back</small>
+            </div>
+          </div>
+        </div>
+        <div class="about-her-card card" data-index="1">
+          <div class="card-inner">
+            <div class="card-front">
+              <div class="about-her-image" style="height: auto; min-height: 200px; max-height: 350px; display: flex; align-items: center; justify-content: center; overflow: hidden;">
+                <img src="images/about-her/her-laugh.jpg" alt="Her Beautiful Laugh" class="about-her-img" loading="lazy" style="width: 100%; height: auto; max-height: 350px; object-fit: contain;" />
+              </div>
+              <div class="about-her-text">
+                <h3>Her Beautiful Laugh</h3>
+                <p style="color: var(--color-text-secondary); margin-top: var(--space-8);">💖 Tap to see why</p>
+              </div>
+            </div>
+            <div class="card-back">
+              <h4>Her Beautiful Laugh</h4>
+              <p style="margin: var(--space-12) 0;">Laugh</p>
+              <small style="color: rgba(255,255,255,0.8);">💕 Tap again to flip back</small>
+            </div>
+          </div>
+        </div>
+        <div class="about-her-card card" data-index="2">
+          <div class="card-inner">
+            <div class="card-front">
+              <div class="about-her-image" style="height: auto; min-height: 200px; max-height: 350px; display: flex; align-items: center; justify-content: center; overflow: hidden;">
+                <img src="images/about-her/her-beauty-1.jpg" alt="Her Natural Beauty" class="about-her-img" loading="lazy" style="width: 100%; height: auto; max-height: 350px; object-fit: contain;" />
+              </div>
+              <div class="about-her-text">
+                <h3>Her Natural Beauty</h3>
+                <p style="color: var(--color-text-secondary); margin-top: var(--space-8);">💖 Tap to see why</p>
+              </div>
+            </div>
+            <div class="card-back">
+              <h4>Her Natural Beauty</h4>
+              <p style="margin: var(--space-12) 0;">Beautiful</p>
+              <small style="color: rgba(255,255,255,0.8);">💕 Tap again to flip back</small>
+            </div>
+          </div>
+        </div>
+        <div class="about-her-card card" data-index="3">
+          <div class="card-inner">
+            <div class="card-front">
+              <div class="about-her-image" style="height: 350px; overflow: hidden; position: relative;">
+                <img src="images/about-her/her-beauty-2.jpg" alt="Her Amazing Eyes" class="about-her-img" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: top;" />
+              </div>
+              <div class="about-her-text">
+                <h3>Her Amazing Eyes</h3>
+                <p style="color: var(--color-text-secondary); margin-top: var(--space-8);">💖 Tap to see why</p>
+              </div>
+            </div>
+            <div class="card-back">
+              <h4>Her Amazing Eyes</h4>
+              <p style="margin: var(--space-12) 0;">Beautiful Eyes</p>
+              <small style="color: rgba(255,255,255,0.8);">💕 Tap again to flip back</small>
+            </div>
+          </div>
+        </div>
+        <div class="about-her-card card" data-index="4">
+          <div class="card-inner">
+            <div class="card-front">
+              <div class="about-her-image" style="height: 350px; overflow: hidden; position: relative;">
+                <img src="images/about-her/her-portrait-1.jpg" alt="Her Gentle Spirit" class="about-her-img" loading="lazy" style="width: 100%; height: auto; max-height: 350px; object-fit: contain;" />
+              </div>
+              <div class="about-her-text">
+                <h3>Her Gentle Spirit</h3>
+                <p style="color: var(--color-text-secondary); margin-top: var(--space-8);">💖 Tap to see why</p>
+              </div>
+            </div>
+            <div class="card-back">
+              <h4>Her Gentle Spirit</h4>
+              <p style="margin: var(--space-12) 0;">Gentle soul</p>
+              <small style="color: rgba(255,255,255,0.8);">💕 Tap again to flip back</small>
+            </div>
+          </div>
+        </div>
+        <div class="about-her-card card" data-index="5">
+          <div class="card-inner">
+            <div class="card-front">
+              <div class="about-her-image" style="height: 350px; overflow: hidden; position: relative;">
+                <img src="images/about-her/her-portrait-2.jpg" alt="Her Loving Support" class="about-her-img" loading="lazy" style="width: 100%; height: auto; max-height: 350px; object-fit: contain;" />
+              </div>
+              <div class="about-her-text">
+                <h3>Her Loving Support</h3>
+                <p style="color: var(--color-text-secondary); margin-top: var(--space-8);">💖 Tap to see why</p>
+              </div>
+            </div>
+            <div class="card-back">
+              <h4>Her Loving Support</h4>
+              <p style="margin: var(--space-12) 0;">Support System</p>
+              <small style="color: rgba(255,255,255,0.8);">💕 Tap again to flip back</small>
+            </div>
+          </div>
+        </div>
+        <div class="about-her-card card" data-index="6">
+          <div class="card-inner">
+            <div class="card-front">
+              <div class="about-her-image" style="height: 350px; overflow: hidden; position: relative;">
+                <img src="images/about-her/her-candid-1.jpg" alt="Her Playful Nature" class="about-her-img" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: top;" />
+              </div>
+              <div class="about-her-text">
+                <h3>Her Playful Nature</h3>
+                <p style="color: var(--color-text-secondary); margin-top: var(--space-8);">💖 Tap to see why</p>
+              </div>
+            </div>
+            <div class="card-back">
+              <h4>Her Playful Nature</h4>
+              <p style="margin: var(--space-12) 0;">Choti Bacchi Ho Kya?</p>
+              <small style="color: rgba(255,255,255,0.8);">💕 Tap again to flip back</small>
+            </div>
+          </div>
+        </div>
+        <div class="about-her-card card" data-index="7">
+          <div class="card-inner">
+            <div class="card-front">
+              <div class="about-her-image" style="height: 350px; overflow: hidden; position: relative;">
+                <img src="images/about-her/her-candid-2.jpg" alt="Her Perfect Love" class="about-her-img" loading="lazy" style="width: 100%; height: auto; max-height: 350px; object-fit: contain;" />
+              </div>
+              <div class="about-her-text">
+                <h3>Her Perfect Love</h3>
+                <p style="color: var(--color-text-secondary); margin-top: var(--space-8);">💖 Tap to see why</p>
+              </div>
+            </div>
+            <div class="card-back">
+              <h4>Her Perfect Love</h4>
+              <p style="margin: var(--space-12) 0;">MY BETTER HALF 💖💖💖💖</p>
+              <small style="color: rgba(255,255,255,0.8);">💕 Tap again to flip back</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+  
+
+  <!-- Timeline Section -->
+  <section id="timeline" class="timeline-section py-16">
+    <div class="container">
+      <h2 class="text-center mb-8">Our Love Story</h2>
+      <p class="text-center mb-16" style="color: var(--color-text-secondary);">Swipe through our journey together</p>
+      <div class="timeline-wrapper">
+        <div class="timeline-cards" id="timeline-cards">
+          <!-- Timeline cards will be generated by JavaScript -->
+        </div>
+      </div>
+      <div class="timeline-nav">
+        <button id="timeline-prev" class="btn btn--outline">← Previous</button>
+        <button id="timeline-next" class="btn btn--outline">Next →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Photo Gallery Section -->
+  <section id="gallery" class="gallery-section py-16">
+    <div class="container">
+      <h2 class="text-center mb-8">Photo Gallery</h2>
+      <p class="text-center mb-16" style="color: var(--color-text-secondary);">16 beautiful memories organized by category</p>
+      <div class="gallery-categories" id="gallery-categories">
+        <!-- Category tabs will be generated by JavaScript -->
+      </div>
+      <div class="gallery-grid" id="gallery-grid">
+        <!-- Gallery cards will be generated by JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Love Notes Section -->
+  <section id="love-notes" class="love-notes-section py-16">
+    <div class="container">
+      <h2 class="text-center mb-8">Love Messages for You</h2>
+      <p class="text-center mb-16" style="color: var(--color-text-secondary);">Tap the letters to read sweet messages</p>
+      <div class="love-notes-grid">
+        <!-- Love note cards will be generated by JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Special Memories Carousel Section -->
+  <section id="special-memories" class="special-memories-section py-16">
+    <div class="container">
+      <h2 class="text-center mb-8">Special Memories</h2>
+      <p class="text-center mb-16" style="color: var(--color-text-secondary);">Swipe through our most precious moments</p>
+      <div class="memories-carousel-wrapper">
+        <div id="special-carousel" class="special-carousel">
+          <!-- Special memory items will be generated by JavaScript -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Overlay -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true">
+    <div class="lightbox-content" role="document">
+      <button class="btn btn--secondary btn--sm close-lightbox" aria-label="Close">✕</button>
+      <div id="lightbox-image" class="lightbox-image"></div>
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- Love Letter Modal -->
+  <div id="love-letter-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-content card">
+      <div class="card__body">
+        <button class="close-modal btn btn--outline btn--sm">✕</button>
+        <div class="letter-content">
+          <h3 class="letter-title">A Love Letter For You</h3>
+          <div class="letter-text" id="letter-text"></div>
+          <div class="letter-signature">
+            <p>With all my love,<br>Your sweetheart 💖</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer py-16 text-center">
+    <div class="container">
+      <h3 style="font-family: 'Dancing Script', cursive; color: var(--color-primary); margin-bottom: var(--space-12);">
+        Made with 💖 for beautiful wiefyy Maryam
+      </h3>
+      <p class="mb-8">november 19, 2022 - September 27, 2025</p>
+
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
